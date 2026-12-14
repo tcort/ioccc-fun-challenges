@@ -14,6 +14,8 @@ The solution is straightforward:
 - break out of the invader matching loop if the first invader doesn't match
 - add a case to handle the shift+tab input
 
+Solution is in [prog.challenge.c](./prog.challenge.c)
+
 ### Part 1: only closest invader
 
 There is a loop with a conditional which checks for a matching invader. Add a
