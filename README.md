@@ -1,5 +1,3 @@
 # IOCCC Fun Challenges
 
-## 2025/howe
-
-- [Solution](./2025/howe/CHALLENGE.md)
+- [2025/howe](./2025/howe/CHALLENGE.md)
