@@ -23,7 +23,7 @@ conditional after invader matching to break out of the loop when it isn't a
 blank space.
 
 ```
-if(v[g+i]!='Z'+-'N')break;}
+if(v[g+i]!='Z'+-'N')break;
 ```
 
 ### Part 2: reverse cycle with shift+tab
